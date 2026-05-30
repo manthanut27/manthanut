@@ -1,0 +1,23 @@
+{
+  "projectId": "9562702009269146649",
+  "projectTitle": "Manthan Utekar — Mercury Portfolio",
+  "designSystemAssetId": "337ca1d69be64451900369605e979f1e",
+  "screens": [
+    {
+      "id": "91ebd1d342fd458f8bc671fa4431f673",
+      "title": "Manthan Utekar - Portfolio (Hero + About)",
+      "type": "DESKTOP"
+    },
+    {
+      "id": "d86d46b27b12477da4295407055d0e5a",
+      "title": "Manthan Utekar - Portfolio Expanded (Projects + Skills)",
+      "type": "DESKTOP"
+    },
+    {
+      "id": "1da6e6e204ec42baab92fe06ba7d118c",
+      "title": "Portfolio - Experience & Contact",
+      "type": "DESKTOP"
+    }
+  ],
+  "createdAt": "2026-05-28T16:39:10Z"
+}
